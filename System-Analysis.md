@@ -52,16 +52,12 @@
 
 <br> 
 
-### 5) Add Task To Section
+### 5) Logout
 
-|   | User                          |   | System                                 |
-|---|-------------------------------|---|----------------------------------------|
-| 1 | Selects a task                |   |                                        |
-|   |                               | 2 | Show Task Info                         |
-| 3 | Selects 'Add Task to Section' |   |                                        |
-|   |                               | 4 | Request which Section                  |
-| 5 | Selects wanted Section        |   |                                        |
-|   |                               | 6 | Add Task to section, go back to step 2 |
+|   | User / Admin             |   | System                                                                   |
+|---|--------------------------|---|--------------------------------------------------------------------------|
+| 1 | User selects Logout User |   |                                                                          |
+|   |                          | 2 | System ends relevant processes, stores data, and returns to login screen |
 
 <br> 
 
@@ -246,16 +242,7 @@
 
 <br> 
 
-### 22) Logout
-
-|   | User / Admin             |   | System                                                                   |
-|---|--------------------------|---|--------------------------------------------------------------------------|
-| 1 | User selects Logout User |   |                                                                          |
-|   |                          | 2 | System ends relevant processes, stores data, and returns to login screen |
-
-<br> 
-
-### 23) View List Of All Users
+### 22) View List Of All Users
 
 |   | Admin                     |   | System                                           |
 |---|---------------------------|---|--------------------------------------------------|
@@ -264,7 +251,7 @@
 
 <br> 
 
-### 24) Reset Password
+### 23) Reset Password
 
 |   | Admin                                              |   | System                                                          |
 |---|----------------------------------------------------|---|-----------------------------------------------------------------|
