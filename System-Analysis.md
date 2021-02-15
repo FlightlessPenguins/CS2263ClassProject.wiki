@@ -6,7 +6,7 @@
 
 ### 1) Login
 
-| # | User / Admin     | # | System                                                        |
+|   | User / Admin     |   | System                                                        |
 |---|------------------|---|---------------------------------------------------------------|
 |   |                  | 1 | Shows Login/Register Screen                                   |
 | 2 | Inserts Username |   |                                                               |
