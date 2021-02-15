@@ -6,7 +6,7 @@
 
 ### 1) Login
 
-| # | User             | # | System                                                        |
+| # | User / Admin     | # | System                                                        |
 |---|------------------|---|---------------------------------------------------------------|
 |   |                  | 1 | Shows Login/Register Screen                                   |
 | 2 | Inserts Username |   |                                                               |
@@ -158,7 +158,7 @@
 
 ### 14) Open App
 
-|   | User                         |   | System                                                                 |
+|   | User / Admin                 |   | System                                                                 |
 |---|------------------------------|---|------------------------------------------------------------------------|
 | 1 | User opens the Task List App |   |                                                                        |
 |   |                              | 2 | Displays Logo for 3-5 seconds, then prompts user to login or register. |
@@ -189,7 +189,7 @@
 
 ### 17) Update User Info
 
-|   | User                                                       |   | System                                                                                                                                                                                  |
+|   | User / Admin                                               |   | System                                                                                                                                                                                  |
 |---|------------------------------------------------------------|---|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 1 | Tells the app to update their profile information.         |   |                                                                                                                                                                                         |
 |   |                                                            | 2 | Provides user with current profile information, and asks what to update, and with what data.                                                                                            |
@@ -239,7 +239,7 @@
 
 ### 21) Close Program
 
-|   | User                               |   | System                                                                                                  |
+|   | User / Admin                       |   | System                                                                                                  |
 |---|------------------------------------|---|---------------------------------------------------------------------------------------------------------|
 | 1 | User clicks button to exit program |   |                                                                                                         |
 |   |                                    | 2 | System stores relevant data for later use and ends process (or just ends if we require manually saving) |
@@ -248,7 +248,7 @@
 
 ### 22) Logout
 
-|   | User                     |   | System                                                                   |
+|   | User / Admin             |   | System                                                                   |
 |---|--------------------------|---|--------------------------------------------------------------------------|
 | 1 | User selects Logout User |   |                                                                          |
 |   |                          | 2 | System ends relevant processes, stores data, and returns to login screen |
