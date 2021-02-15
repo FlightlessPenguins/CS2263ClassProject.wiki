@@ -86,27 +86,27 @@
 
 <br> 
 
-### 8) Change Section Title
+### 8) Change Section Info
 
 |   | User                                        |   | System                                                             |
 |---|---------------------------------------------|---|--------------------------------------------------------------------|
 | 1 | User selects section that they want to edit |   |                                                                    |
-| 2 | User requests to edit the title             |   |                                                                    |
-|   |                                             | 3 | The system requests the new title from the user                    |
-| 4 | User inputs new title                       |   |                                                                    |
-|   |                                             | 5 | System changes the old title with the new title given by the user. |
+| 2 | User requests to edit the title/desc.       |   |                                                                    |
+|   |                                             | 3 | The system requests the new data from the user                    |
+| 4 | User inputs new info                        |   |                                                                    |
+|   |                                             | 5 | System modifies the section accordingly, displays results.         |
 
 <br> 
 
-### 9) Change List Title
+### 9) Change List Info
 
 |   | User                                               |   | System                                                  |
 |---|----------------------------------------------------|---|---------------------------------------------------------|
 | 1 | User selects list that they want to edit           |   |                                                         |
-| 2 | User asks the System to edit the title             |   |                                                         |
-|   |                                                    | 3 | The system prompts the user for the new title           |
-| 4 | User gives the system the new title for their list |   |                                                         |
-|   |                                                    | 5 | System replaces the lists old title with the new title. |
+| 2 | User asks to edit the title/desc/comment.          |   |                                                         |
+|   |                                                    | 3 | The system prompts the user for the new data           |
+| 4 | User gives the system the new info for their list  |   |                                                         |
+|   |                                                    | 5 | System replaces Modifies the list accordingly, shows results |
 
 <br> 
 
