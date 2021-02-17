@@ -33,7 +33,7 @@ User 7346 gives incorrect credentials.
 
 __THEN:__ <br>
 A popup says "The username or password was incorrect".
----
+
 ## Use Case 2 Create Task:
 
 __GIVEN:__ <br>
@@ -158,7 +158,7 @@ Section "Cooking" is created inside "At Home".
 
 __AND:__ <br>
 Task "Make Cookies" is added to section cooking.
----
+
 ## Use Case 3 Sort Tasks:
 
 __GIVEN:__ <br>
@@ -274,7 +274,7 @@ User changes Task Lists, or changes screens to a task list.
 
 __THEN:__ <br>
 Sorts Tasks according to last sorting order, or Task Name (asc) if none found.
----
+
 ## Use Case 4 Add Subtask:
 
 __GIVEN:__ <br>
@@ -308,7 +308,7 @@ User 4001 is informed that this action cannot be carried out because the task "b
 
 __AND:__ <br>
 User 4001 is returned home where their list "Baking projects" is displayed.
----
+
 ## Use Case 5 Logout:
 
 __GIVEN:__ <br>
@@ -336,7 +336,7 @@ The system exits admin 5151 to related menu.
 
 __AND:__ <br>
 System returns to the login screen.
----
+
 ## Use Case 6 Change Task Info:
 
 __GIVEN:__ <br>
@@ -376,7 +376,7 @@ Informs user "Please submit a Todo item Name".
 
 __AND:__ <br>
 System returns to Update Task.
----
+
 ## Use Case 7 Create Task List:
 
 __GIVEN:__ <br>
@@ -410,7 +410,7 @@ A new task list is created with the default name and comment ("" or void (tbd)) 
 
 __AND:__ <br>
 Shows user with ID 7001 their newly created Task List in the Home screen.
----
+
 ## Use Case 8 Change Section Info:
 
 __GIVEN:__ <br>
@@ -425,7 +425,7 @@ User 8000 requests to change the section title to "kids' bathroom."
 __THEN:__ <br>
 The section title "bathroom" is replaced with "kids' bathroom" and the list with the updated section is displayed.
 
-## Use Case 8.1 Change Section Info:
+### Use Case 8.1 Change Section Info:
 
 __GIVEN:__ <br>
 A logged-in user with ID 8111.
@@ -438,7 +438,7 @@ User 8111 requests to change the section description to "Exercises to increase u
 
 __THEN:__ <br>
 The section description is updated from nothing to "Exercises to increase upper body strength."
----
+
 ## Use Case 9 Change List Info:
 
 __GIVEN:__ <br>
@@ -472,7 +472,7 @@ The section description is updated from "stuff for the plants" to "Tasks that ne
 
 __AND:__ <br>
 User 9000 is returned home where their list "Plant Maintenance" is displayed.
----
+
 ## Use Case 10 Archive List:
 
 __GIVEN:__ <br>
@@ -506,7 +506,7 @@ The user is informed that the list "Biology Lab" cannot be archived.
 
 __AND:__ <br>
 User 1111 is returned home where their list "Biology Lab" is still not displayed.
----
+
 ## Use Case 11 Search Tasks:
 
 __GIVEN:__ <br>
@@ -517,7 +517,7 @@ User 1100 enters "Feed" into search.
 
 __THEN:__ <br>
 Results including the string "Feed" are displayed.
----
+
 ## Use Case 12 Filter/Sort Tasks:
 
 __GIVEN:__ <br>
@@ -553,7 +553,7 @@ User 1202 selects "Recent" to search.
 
 __THEN:__ <br>
 Results filtering "Completed" are displayed sorted by "Recent".
----
+
 ## Use Case 13 Reschedule Overdue Task List:
 
 __GIVEN:__ <br>
@@ -610,7 +610,7 @@ Informs user "The reschedule date wasn't specified. Submit with "mm/dd/yyyy".
 
 __AND:__ <br>
 Returns to reschedule the "Overdue List".
----
+
 ## Use Case 14 Open App:
 
 __GIVEN:__ <br>
@@ -621,7 +621,7 @@ User opens the app (Todo List Manager).
 
 __THEN:__ <br>
 Displays our Logo for 3 seconds, then shows the "Login/Register" screen.
----
+
 ## Use Case 15 Register New User:
 
 __GIVEN:__ <br>
@@ -760,7 +760,7 @@ A new account is created, with fields email, password, first name, last name, bi
 
 __AND:__ <br>
 Takes user to their Home, an empty task list.
----
+
 ## Use Case 16 Reschedule Task:
 
 __GIVEN:__ <br>
@@ -778,7 +778,7 @@ The user's (ID 1600) task (ID 21) date is rescheduled for Feb 22, 2021.
 __AND:__ <br>
 Shows user (ID 1600) their updated Task (ID 21).
 
-## Use Case 16.1 Reschedule Task:
+### Use Case 16.1 Reschedule Task:
 
 __GIVEN:__ <br>
 A logged in user with ID 1601.
@@ -798,7 +798,7 @@ Informs user "The reschedule date submitted had an invalid format. Submit with "
  __AND:__ <br>
 Returns user (ID 1601) to the Edit Task screen for Task ID 21.
 
-## Use Case 16.2 Reschedule Task:
+### Use Case 16.2 Reschedule Task:
 
 __GIVEN:__ <br>
 A logged in user with ID 1602.
@@ -817,7 +817,7 @@ Informs user (ID 1601) "The reschedule date wasn't specified. Submit with "mm/dd
 
  __AND:__ <br>
 Returns user (ID 1601) to the Edit Task screen for Task ID 21.
----
+
 ## Use Case 17 Update User Info:
 
 __GIVEN:__ <br>
@@ -831,7 +831,7 @@ User requests to update their profile information.
 
 __THEN:__ <br>
 Same conditions as "Register New User", except on a failed attempt, it should return user to their profile page, instead of the Register page.
----
+
 ## Use Case 18 Create Section:
 
 __GIVEN:__ <br>
@@ -874,7 +874,7 @@ Creates a new section for user (ID 1801), with name "", and description "", with
 
 __AND:__ <br>
 Shows user (ID 1800) their newly created, empty, section.
----
+
 ## Use Case 19 Move Task to Different Section:
 
 __GIVEN:__<br>
@@ -888,7 +888,7 @@ User 1900 opens task "Make Brownies", selects Move Section", selects "At Home fo
 
 __THEN:__ <br>
 Task "Make Brownies" is moved to section "Cooking" in list "At Home".
----
+
 ## Use Case 20 Move Task to Different List:
 __GIVEN:__<br>
 A user with ID 1900 is logged in.
@@ -901,7 +901,7 @@ User 1900 opens task "Make Brownies", selects Move List, and selects "At Home" f
 
 __THEN:__ <br>
 Task "Make Brownies" is moved to list "At Home".
----
+
 ## Use Case 21 Close App:
 
 __GIVEN:__<br>
@@ -983,7 +983,7 @@ The button sends an interrupt command.
 
 __AND:__ <br>
 The program closes.
----
+
 ## Use Case 22 View List of All Users:
 
 __GIVEN:__ <br>
@@ -1008,7 +1008,7 @@ Admin user (ID 0220) requests a list of all registered users.
 
 __THEN:__ <br>
 Inform admin "No users found".
----
+
 ## Use Case 23 Reset Password:
 
 __GIVEN:__ <br>
