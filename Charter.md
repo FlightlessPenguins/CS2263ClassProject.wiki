@@ -20,7 +20,7 @@ These roles are not set in stone; we may feel the need to swap things around as 
 
     Development: Alex Losser
 
-    Testing: Liam Andrus
+    Testing: Brandon Watkins
 
     Deployment: Liam Andrus
 
