@@ -72,3 +72,39 @@
 
 ## Implementation Class Diagram
 ![Implementation Class Diagram](https://github.com/FlightlessPenguins/CS2263ClassProject/blob/main/DesignResources/ImplementationClassDiagram.png)
+
+## Design Patterns
+Notes regarding design decisions influenced by design patterns that we wanted/needed to incorporate (how we decided to incorporate the design pattern, and the reasoning for the change).
+
+### 1) Singleton
+__Decision:__ <br>
+
+__Reasoning:__ <br>
+
+
+### 2) Command
+__Decision:__ <br>
+
+__Reasoning:__ <br>
+
+
+### 3) State
+__Decision:__ <br>
+
+__Reasoning:__ <br>
+
+
+### 4) Visitor
+__Decision:__ <br>
+
+__Reasoning:__ <br>
+
+
+### 5) MVC
+__Decision:__ <br>
+
+__Reasoning:__ <br>
+
+
+## UI Design
+
