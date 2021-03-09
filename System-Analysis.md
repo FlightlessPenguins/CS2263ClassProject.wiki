@@ -31,12 +31,10 @@
 
 |   | User                              |   | System                                      |
 |---|-----------------------------------|---|---------------------------------------------|
-| 1 | Enters search query in search bar |   |                                             |
-|   |                                   | 2 | Locate matching tasks and display in a list |
-| 3 | Asks to order the tasks           |   |                                             |
-|   |                                   | 4 | Displays Order By popup/menu                |
-| 5 | Select option and apply           |   |                                             |
-|   |                                   | 6 | Orders tasks based on selected option       |
+| 1 | Asks to order the tasks           |   |                                             |
+|   |                                   | 2 | Displays Order By popup/menu                |
+| 3 | Selects category and asc or desc  |   |                                             |
+|   |                                   | 4 | Orders tasks based on selected option       |
 
 <br>
 
