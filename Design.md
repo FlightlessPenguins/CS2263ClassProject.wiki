@@ -2,31 +2,31 @@
 ## Sequence Diagrams
 
 ### 1) Login
-![Sequence Diagram 1](https://github.com/FlightlessPenguins/CS2263ClassProject/blob/main/DesignResources/SequenceDiagram1.png)
+![Sequence Diagram 1](https://github.com/FlightlessPenguins/CS2263ClassProject/blob/main/DesignResources/SequenceDiagram01.png)
 
 ### 2) Create Task
-![Sequence Diagram 2](https://github.com/FlightlessPenguins/CS2263ClassProject/blob/main/DesignResources/SequenceDiagram2.png)
+![Sequence Diagram 2](https://github.com/FlightlessPenguins/CS2263ClassProject/blob/main/DesignResources/SequenceDiagram02.png)
 
 ### 3) Sort Tasks
-![Sequence Diagram 3](https://github.com/FlightlessPenguins/CS2263ClassProject/blob/main/DesignResources/SequenceDiagram3.png)
+![Sequence Diagram 3](https://github.com/FlightlessPenguins/CS2263ClassProject/blob/main/DesignResources/SequenceDiagram03.png)
 
 ### 4) Add Subtask
-![Sequence Diagram 4](https://github.com/FlightlessPenguins/CS2263ClassProject/blob/main/DesignResources/SequenceDiagram4.png)
+![Sequence Diagram 4](https://github.com/FlightlessPenguins/CS2263ClassProject/blob/main/DesignResources/SequenceDiagram04.png)
 
 ### 5) Logout
-![Sequence Diagram 5](https://github.com/FlightlessPenguins/CS2263ClassProject/blob/main/DesignResources/SequenceDiagram5.png)
+![Sequence Diagram 5](https://github.com/FlightlessPenguins/CS2263ClassProject/blob/main/DesignResources/SequenceDiagram05.png)
 
 ### 6) Change Task Info
-![Sequence Diagram 6](https://github.com/FlightlessPenguins/CS2263ClassProject/blob/main/DesignResources/SequenceDiagram6.png)
+![Sequence Diagram 6](https://github.com/FlightlessPenguins/CS2263ClassProject/blob/main/DesignResources/SequenceDiagram06.png)
 
 ### 7) Create Task List
-![Sequence Diagram 7](https://github.com/FlightlessPenguins/CS2263ClassProject/blob/main/DesignResources/SequenceDiagram7.png)
+![Sequence Diagram 7](https://github.com/FlightlessPenguins/CS2263ClassProject/blob/main/DesignResources/SequenceDiagram07.png)
 
 ### 8) Change Section Info
-![Sequence Diagram 8](https://github.com/FlightlessPenguins/CS2263ClassProject/blob/main/DesignResources/SequenceDiagram8.png)
+![Sequence Diagram 8](https://github.com/FlightlessPenguins/CS2263ClassProject/blob/main/DesignResources/SequenceDiagram08.png)
 
 ### 9) Change List Info
-![Sequence Diagram 9](https://github.com/FlightlessPenguins/CS2263ClassProject/blob/main/DesignResources/SequenceDiagram9.png)
+![Sequence Diagram 9](https://github.com/FlightlessPenguins/CS2263ClassProject/blob/main/DesignResources/SequenceDiagram09.png)
 
 ### 10) Archive List
 ![Sequence Diagram 10](https://github.com/FlightlessPenguins/CS2263ClassProject/blob/main/DesignResources/SequenceDiagram10.png)
