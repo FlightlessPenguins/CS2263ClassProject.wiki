@@ -79,32 +79,43 @@ Notes regarding design decisions influenced by design patterns that we wanted/ne
 ### 1) Singleton
 __Decision:__ <br>
 
+
 __Reasoning:__ <br>
 
 
 ### 2) Command
 __Decision:__ <br>
+Not incorporated yet, haven't gotten to this lecture yet.
 
 __Reasoning:__ <br>
 
 
 ### 3) State
 __Decision:__ <br>
+Not incorporated yet, haven't gotten to this lecture yet.
 
 __Reasoning:__ <br>
 
 
 ### 4) Visitor
 __Decision:__ <br>
+We decided to incorporate the Visitor pattern to handle searching for Tasks, Sections, and/or Lists. Lists and Sections are broken into their sub-parts, until eventually visit(Task) for the individual Tasks is called. So technically all search results utilize visit(Task). The "Element" interface was named Searchable, and is implemented by Task, TaskList, and Section, and is used by the SearchTaskVisitor, which implements SearchVisitor. We also utilized the Object Adapter pattern, see below.
 
 __Reasoning:__ <br>
-
+We weren't originally using any specific pattern to handle searching, and it seemed like we could apply this reasonably well to searches, and that it would make searching significantly less complex than originally planned.
 
 ### 5) MVC
 __Decision:__ <br>
+Not incorporated yet, haven't gotten to this lecture yet.
 
 __Reasoning:__ <br>
 
+### 6) Object Adapter
+__Decision:__ <br>
+We decided to incorporate the Object Adapter pattern throughout, mainly utilizing Lists as the adaptee, and also, notably, for our search functionality. We decided to make all Tasks being displayed belong to a TaskList (not necessarily their actual TaskList), and so it seemed fitting to add the search(searchTerm) function to the TaskList class. However, search will actually be backed by the SearchTaskVisitor class.
+
+__Reasoning:__ <br>
+utilizing the simpler search(searchTerm) allows callers to not need to know what goes on in the background, or that it's a visiter; "search" makes much more sense than "visit".
 
 ## UI Design
 
