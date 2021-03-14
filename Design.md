@@ -78,10 +78,10 @@ Notes regarding design decisions influenced by design patterns that we wanted/ne
 
 ### 1) Singleton
 __Decision:__ <br>
-
+We are using a singleton pattern for our System and UI classes.
 
 __Reasoning:__ <br>
-
+We have decided to implement the singleton pattern in these classes because we do not want there to be more than one instantiation of these classes.
 
 ### 2) Command
 __Decision:__ <br>
@@ -118,4 +118,3 @@ __Reasoning:__ <br>
 utilizing the simpler search(searchTerm) allows callers to not need to know what goes on in the background, or that it's a visiter; "search" makes much more sense than "visit".
 
 ## UI Design
-
