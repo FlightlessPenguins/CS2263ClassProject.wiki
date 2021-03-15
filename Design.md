@@ -118,8 +118,9 @@ __Reasoning:__ <br>
 utilizing the simpler search(searchTerm) allows callers to not need to know what goes on in the background, or that it's a visiter; "search" makes much more sense than "visit".
 
 ## UI Design
-
+###
 ![UI Design 1](https://github.com/FlightlessPenguins/CS2263ClassProject/blob/main/DesignResources/UI01.png)
+###
 ![UI Design 1](https://github.com/FlightlessPenguins/CS2263ClassProject/blob/main/DesignResources/UI01.png)
 ![UI Design 1](https://github.com/FlightlessPenguins/CS2263ClassProject/blob/main/DesignResources/UI01.png)
 ![UI Design 1](https://github.com/FlightlessPenguins/CS2263ClassProject/blob/main/DesignResources/UI01.png)
